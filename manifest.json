@@ -1,0 +1,71 @@
+{
+  "id": "lunbufucong",
+  "title": "论不服从",
+  "author": "艾里希·弗洛姆",
+  "category": "psyche",
+  "audio_dir": "lunbufucong",
+  "repo": "wilson2000go/lunbufucong-audiobook",
+  "total_duration": 15621,
+  "tracks": [
+    {
+      "index": 1,
+      "title": "序言_服从人性不服从偶像",
+      "file": "audio/lunbufucong/01_序言_服从人性不服从偶像.mp3",
+      "duration": 673
+    },
+    {
+      "index": 2,
+      "title": "第一章_价值观心理学与人类生存之道",
+      "file": "audio/lunbufucong/02_第一章_价值观心理学与人类生存之道.mp3",
+      "duration": 1350
+    },
+    {
+      "index": 3,
+      "title": "第二章_作为心理和道德问题的不服从",
+      "file": "audio/lunbufucong/03_第二章_作为心理和道德问题的不服从.mp3",
+      "duration": 1238
+    },
+    {
+      "index": 4,
+      "title": "第三章_人本主义精神分析之于马克思理论的应用",
+      "file": "audio/lunbufucong/04_第三章_人本主义精神分析之于马克思理论的应用.mp3",
+      "duration": 1412
+    },
+    {
+      "index": 5,
+      "title": "第四章_先知与祭司",
+      "file": "audio/lunbufucong/05_第四章_先知与祭司.mp3",
+      "duration": 3282
+    },
+    {
+      "index": 6,
+      "title": "第五章_以人为重",
+      "file": "audio/lunbufucong/06_第五章_以人为重.mp3",
+      "duration": 1766
+    },
+    {
+      "index": 7,
+      "title": "第六章_人本主义的社会主义",
+      "file": "audio/lunbufucong/07_第六章_人本主义的社会主义.mp3",
+      "duration": 1405
+    },
+    {
+      "index": 8,
+      "title": "第七章_保证最低收入的心理层面分析",
+      "file": "audio/lunbufucong/08_第七章_保证最低收入的心理层面分析.mp3",
+      "duration": 1275
+    },
+    {
+      "index": 9,
+      "title": "第八章_单边裁军问题",
+      "file": "audio/lunbufucong/09_第八章_单边裁军问题.mp3",
+      "duration": 1620
+    },
+    {
+      "index": 10,
+      "title": "第九章_老年的心理问题",
+      "file": "audio/lunbufucong/10_第九章_老年的心理问题.mp3",
+      "duration": 1600
+    }
+  ]
+}
